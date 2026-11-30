@@ -86,17 +86,17 @@ pie showData
 
 ## Official models and research code
 
-- [DeepSeek-Coder](https://github.com/deepseek-ai/DeepSeek-Coder) - Official code and resources for DeepSeek Coder models. The repository licence covers the code; check the model weight licence separately. ![Stars](https://img.shields.io/github/stars/deepseek-ai/DeepSeek-Coder?style=flat-square&label=%E2%AD%90)
-- [DeepSeek-R1](https://github.com/deepseek-ai/DeepSeek-R1) - Official repository for DeepSeek-R1. Confirm the model-weight licence as well as the repository code licence before commercial use or redistribution of weights. ![Stars](https://img.shields.io/github/stars/deepseek-ai/DeepSeek-R1?style=flat-square&label=%E2%AD%90)
-- [DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3) - Official repository for DeepSeek-V3. Confirm the model-weight licence as well as the repository code licence before commercial use or redistribution of weights. ![Stars](https://img.shields.io/github/stars/deepseek-ai/DeepSeek-V3?style=flat-square&label=%E2%AD%90)
-- [Janus](https://github.com/deepseek-ai/Janus) - Official Janus-series repositories for unified multimodal understanding and generation models. Model and code licences can differ; read both. ![Stars](https://img.shields.io/github/stars/deepseek-ai/Janus?style=flat-square&label=%E2%AD%90)
+- [DeepSeek-Coder](https://github.com/deepseek-ai/DeepSeek-Coder) - Official code and resources for DeepSeek Coder models. The repository licence covers the code; check the model weight licence separately. Stale: last push 2025-11-11, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/deepseek-ai/DeepSeek-Coder?style=flat-square&label=%E2%AD%90)
+- [DeepSeek-R1](https://github.com/deepseek-ai/DeepSeek-R1) - Official repository for DeepSeek-R1. Confirm the model-weight licence as well as the repository code licence before commercial use or redistribution of weights. Stale: last push 2025-06-27, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/deepseek-ai/DeepSeek-R1?style=flat-square&label=%E2%AD%90)
+- [DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3) - Official repository for DeepSeek-V3. Confirm the model-weight licence as well as the repository code licence before commercial use or redistribution of weights. Stale: last push 2025-08-28, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/deepseek-ai/DeepSeek-V3?style=flat-square&label=%E2%AD%90)
+- [Janus](https://github.com/deepseek-ai/Janus) - Official Janus-series repositories for unified multimodal understanding and generation models. Model and code licences can differ; read both. Stale: last push 2025-02-01, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/deepseek-ai/Janus?style=flat-square&label=%E2%AD%90)
 
 ## Official infrastructure and kernels
 
 - [3FS](https://github.com/deepseek-ai/3FS) - A high-performance distributed file system from DeepSeek, aimed at AI training and inference workloads. ![Stars](https://img.shields.io/github/stars/deepseek-ai/3FS?style=flat-square&label=%E2%AD%90)
 - [DeepEP](https://github.com/deepseek-ai/DeepEP) - An official expert-parallel communication library from DeepSeek, used in large MoE training and inference stacks. ![Stars](https://img.shields.io/github/stars/deepseek-ai/DeepEP?style=flat-square&label=%E2%AD%90)
 - [DeepGEMM](https://github.com/deepseek-ai/DeepGEMM) - An official clean and efficient GPU BLAS-style kernel library from DeepSeek. ![Stars](https://img.shields.io/github/stars/deepseek-ai/DeepGEMM?style=flat-square&label=%E2%AD%90)
-- [ESFT](https://github.com/deepseek-ai/ESFT) - Official Expert Specialized Fine-Tuning code from DeepSeek. ![Stars](https://img.shields.io/github/stars/deepseek-ai/ESFT?style=flat-square&label=%E2%AD%90)
+- [ESFT](https://github.com/deepseek-ai/ESFT) - Official Expert Specialized Fine-Tuning code from DeepSeek. Stale: last push 2025-05-22, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/deepseek-ai/ESFT?style=flat-square&label=%E2%AD%90)
 - [FlashMLA](https://github.com/deepseek-ai/FlashMLA) - Official efficient Multi-head Latent Attention kernels from DeepSeek. ![Stars](https://img.shields.io/github/stars/deepseek-ai/FlashMLA?style=flat-square&label=%E2%AD%90)
 
 ## Serving engines with DeepSeek support
